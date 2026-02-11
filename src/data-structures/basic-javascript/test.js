@@ -35,3 +35,19 @@ console.log(last);
 var fruits = ["Banana", "Orange", "Apple", "Mango"];
 fruits.push("Lemon");
 console.log(fruits);
+
+//Static Memory Allocation Example (fixed size array)
+var staticArray = new Array(5); // Array of fixed size 5
+staticArray[0] = 'A';
+staticArray[1] = 'B';
+staticArray[2] = 'C';
+staticArray[3] = 'D';
+staticArray[4] = 'E';
+console.log(staticArray);
+
+//Dynamic Memory Allocation Example (array grows as needed)
+var dynamicArray = [];
+for (var i = 0; i < 5; i++) {
+	dynamicArray.push(i);
+}
+console.log(dynamicArray);
