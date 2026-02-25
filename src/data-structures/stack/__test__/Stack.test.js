@@ -29,6 +29,7 @@ describe('Stack', () => {
     stack.push(9999);
     stack.push(7777);
     stack.push(4444);
+    
 
     expect(stack.toString()).toBe('4444,7777,9999');
 

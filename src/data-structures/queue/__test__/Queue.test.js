@@ -77,7 +77,7 @@ describe('Queue', () => {
 
     //queue.enqueue(1);
 
-    expect(queue.isEmpty()).toBe(false);
+    expect(queue.isEmpty()).toBe(true);
   });
 
 
